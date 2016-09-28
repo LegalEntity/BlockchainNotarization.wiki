@@ -3,6 +3,8 @@
 
 # The Oregon Enactment:
 
+https://www.oregonlegislature.gov/bills_laws/ors/ors194.html
+
 Note: In section 194.300(3)(b) "(b) A description of the record, if any, and type of notarial act" is covered by the title and date of the document (eg: grant deed executed 2015).
 
   194.300 Journal. (1) Except as provided in subsection (11) of this section, a notary public shall maintain one or more journals in which the notary public chronicles all notarial acts that the notary public performs. The notary public shall retain the journal for 10 years after the performance of the last notarial act chronicled in the journal.
