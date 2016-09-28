@@ -1,0 +1,1 @@
+This [blockchain notarization design pattern] provides adequate documentation (or record? or evidence?) of the notarial act?
