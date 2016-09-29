@@ -1,1 +1,1 @@
-This [blockchain notarization design pattern] provides adequate documentation (or record? or evidence?) of the notarial act?
+This [git+blockchain notarization design pattern] provides equivalent (or better) documentation (or record? or evidence?) of notarial acts as would be expected from a notarial journal?
