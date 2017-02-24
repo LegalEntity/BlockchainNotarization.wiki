@@ -1,3 +1,7 @@
+# Hypothesis
+
+This [git+blockchain notarization design pattern] provides equivalent (or better) documentation (or record? or evidence?) of notarial acts as would be expected from a notarial journal?
+
 # The Uniform Law:
 
 * http://www.npa-section.com/images/RULONA_FINAL_10.pdf
